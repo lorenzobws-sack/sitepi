@@ -366,3 +366,19 @@ width: 50%;
 
 }
 }
+
+@media screen and (max-width:1200px){
+    #uff{
+        margin: 0 !important;
+    }
+
+     .imgcid img{
+        width: 15rem;
+    }
+
+    [class*="cidadinha"][class*="active"] {
+
+width: 50%;
+
+}
+}
