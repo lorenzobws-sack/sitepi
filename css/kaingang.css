@@ -124,7 +124,24 @@ body {
     margin-top: 4rem;
     margin-bottom: 4rem;
     padding: 2rem;
+    text-align: justify;
 }
+
+.textinho h3{
+
+    color: #123b29;
+    border-top: 2px solid #a16b2498 ;
+
+}
+
+.textinho h4{
+
+    color: #123b29;
+
+
+}
+
+
 
 .section-cards h2 {
     background-color: rgba(235, 226, 213, 0.685) !important;
@@ -203,7 +220,7 @@ footer li {
 }
 
 /* ================================
-   SEÇÃO DE REFERÊNCIASS
+   SEÇÃO DE REFERÊNCIASSs
 ================================ */
 
 .references-section {
