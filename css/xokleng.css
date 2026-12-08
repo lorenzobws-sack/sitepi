@@ -35,7 +35,7 @@ body {
     border-radius: 1rem;
     background-color: rgba(235, 226, 213, 0.685) !important;
     backdrop-filter: blur(5px) !important;
-    border: 0.1rem solid rgba(82, 82, 82, 0.616) !important;
+    border: 0.2rem solid rgba(82, 82, 82, 0.616) !important;
     margin-top: 0.5rem;
     margin-bottom: 2rem;
     z-index: 1;
@@ -99,7 +99,7 @@ body {
 .carousel {
     background-color: rgba(235, 226, 213, 0.685) !important;
     backdrop-filter: blur(5px) !important;
-    border: 0.1rem solid rgba(82, 82, 82, 0.616) !important;
+    border: 0.2rem solid rgba(82, 82, 82, 0.616) !important;
     border-radius: 2rem;
     margin: 0 auto;
     width: 75%;
@@ -117,8 +117,8 @@ object-fit: cover;
     aspect-ratio: 16 / 10; 
 }
 .textinho{
-    background-color: rgba(235, 226, 213, 0.685) !important;
-    backdrop-filter: blur(10px) !important;
+    background-color: rgba(238, 229, 211, 0.88) !important;
+    backdrop-filter: blur(15px) !important;
     border: 0.1rem solid rgba(82, 82, 82, 0.616) !important;
     border-radius: 1rem;
     margin-top: 4rem; 
@@ -213,9 +213,7 @@ footer li {
       font-weight: 600;
 }
 
-/* ================================
-   SEÇÃO DE REFERÊNCIASS
-================================ */
+/* referências (não se perca)*/
 
 .references-section {
     width: 100%;
@@ -341,6 +339,10 @@ footer li {
 
 
 .references-section .ref a {
+    display: block;
+    width: fit-content;
+    margin-top: 0.5rem;
+
     color: #8d5b19;
     text-decoration: underline;
     text-decoration-color: rgba(141, 91, 25, 0.4);
@@ -348,7 +350,6 @@ footer li {
 
     transition: color 0.2s ease;
 }
-
 .references-section .ref a:hover {
     color: #17432e;
     text-decoration-color: #17432e;
