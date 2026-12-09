@@ -178,6 +178,10 @@ svg {
     pointer-events: none;
     display: none;
     z-index: 1;
+    max-width: calc(100vw - 20px);
+    box-sizing: border-box;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 
 }
 
